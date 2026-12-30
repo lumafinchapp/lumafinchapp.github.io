@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumafinch help</title>
+<meta name="description" content="Use Lumafinch with your iPhone camera, connect a Sony α1, manage a purchase, or contact us.">
+<link rel="icon" href="images/mark.png">
+<style>
+  :root { color-scheme: dark; --ink: #031c21; --card: #092a30; --raised: #11393f; --lime: #c0fa90; --paper: #f5fff9; --muted: #b3ccc9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ink); color: var(--paper); font: 18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
+  header .name { display: flex; align-items: center; gap: 10px; color: var(--paper); font-weight: 700; font-size: 20px; text-decoration: none; }
+  header .name img { width: 34px; height: 34px; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 22px; } a { color: var(--lime); } nav a { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; } nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
+  a:focus-visible, main:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; border-radius: 6px; } main:focus { outline: none; }
+  .skip { position: absolute; left: 16px; top: -80px; background: var(--lime); color: var(--ink); font-weight: 700; padding: 12px 18px; border-radius: 12px; z-index: 1; } .skip:focus { top: 12px; }
+  h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 18px; text-wrap: balance; }
+  h2 { font-size: clamp(27px, 3.6vw, 38px); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 12px; text-wrap: balance; }
+  h3 { font-size: 19px; margin: 0 0 4px; } p { margin: 0 0 14px; } .muted { color: var(--muted); }
+  footer { border-top: 1px solid var(--raised); margin-top: 72px; padding-top: 26px; padding-bottom: 48px; font-size: 15px; color: var(--muted); }
+  footer nav { margin-bottom: 12px; }
+  main.wrap { max-width: 720px; } h1 { font-size: 42px; margin-top: 26px; } main h2 { font-size: 22px; margin: 36px 0 8px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="name" href="index.html"><img src="images/mark.png" alt="" width="34" height="34">Lumafinch</a>
+  <nav aria-label="Main"><a href="support.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+  <h1>Help</h1>
+  <p>Email <a href="mailto:gphilvos@gmail.com">gphilvos@gmail.com</a>. Tell us your iPhone model and, if you use one, your camera and lens.</p>
+  <h2>Can I use Lumafinch without a Sony camera?</h2>
+  <p>Yes. Lumafinch works with the iPhone camera on its own. On the Shoot tab, tap Change, choose iPhone camera, then pick a moment.</p>
+  <h2>My Sony camera won't connect</h2>
+  <ul>
+    <li><strong>By cable:</strong> you need an iPhone with USB-C and a cable that carries data. Some charging cables don't. In Lumafinch, open Settings, tap Change, choose USB-C, and follow the steps for your camera.</li>
+    <li><strong>By Wi-Fi:</strong> unplug the cable. Join your camera's own Wi-Fi in the iPhone's Settings, then come back to Lumafinch and tap Connect. That network has no internet, which is normal.</li>
+    <li><strong>If Wi-Fi asks for Access Authentication:</strong> Lumafinch doesn't support it yet. Use the cable.</li>
+    <li>Keep the camera awake and out of its menus.</li>
+    <li>If iPhone asks to allow the camera or local network, tap Allow.</li>
+  </ul>
+  <h2 id="cameras">Which cameras work?</h2>
+  <p><strong>Tested on a real camera:</strong> Sony α1.</p>
+  <p><strong>Listed in the app, but not yet tested on a real camera:</strong> α1 II, α9 III, α7R VI, α7R V, α7 V, α7 IV, α7S III, α7CR, α7C II, α6700, ZV-E1, ZV-E10 II, ZV-E10 and RX1R III. Some things may not work, so check the first settings on the camera's screen.</p>
+  <p>Older models, such as the α7 III and α7R IV, and cameras from other brands can't connect.</p>
+  <h2>A setting didn't change on my camera</h2>
+  <p>Some settings belong to a dial or menu on the camera, so the app can't change them. Lumafinch tells you which one. A half-pressed shutter button also locks settings.</p>
+  <h2>Where are my photos?</h2>
+  <p>Edits you save go to Apple's Photos app. Your work in progress stays on the Photos tab in Lumafinch.</p>
+  <p>Photos taken with a Sony stay on the camera's card. To copy new ones to your iPhone too, choose a size under Save photos to this iPhone.</p>
+  <h2>Get back what I bought</h2>
+  <p>Open Packs and tap Restore purchases. Use the same Apple Account you bought with.</p>
+  <h2>Cancel the yearly plan</h2>
+  <p>Open the iPhone's Settings, tap your name, then Subscriptions, then Lumafinch. Cancel at least 24 hours before it renews. Deleting the app doesn't cancel the plan.</p>
+  <h2>Get a refund</h2>
+  <p>Apple handles refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+</main>
+<footer class="wrap">
+  <nav aria-label="Footer"><a href="support.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></nav>
+  <p>Lumafinch isn't affiliated with or endorsed by Sony or Apple. Sony and α are trademarks of Sony Group Corporation. iPhone is a trademark of Apple Inc.</p>
+  <p>© 2026 Phil Vo</p>
+</footer>
+</body>
+</html>
